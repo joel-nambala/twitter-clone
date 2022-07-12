@@ -6,7 +6,7 @@
   "scripts": {
     "server": "live-server",
     "watch:sass": "node-sass sass/main.scss css/style.css -w",
-    "start": "npm-run-all --parallel server watch:sass"
+    "start": "node init && npm-run-all --parallel server watch:sass"
   },
   "author": "joel nambala",
   "license": "ISC",

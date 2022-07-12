@@ -19,3 +19,4 @@ bin-release/
 
 # Ignore the node modules
 node_modules
+config.bat
